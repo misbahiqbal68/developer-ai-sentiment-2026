@@ -1,0 +1,523 @@
+{
+  "rows": 30903,
+  "favorable": {
+    "Approved tools + guidance": {
+      "yes": 2001,
+      "n": 2897,
+      "pct": 69.1,
+      "margin": 1.7
+    },
+    "Varies by team": {
+      "yes": 1181,
+      "n": 1853,
+      "pct": 63.7,
+      "margin": 2.2
+    },
+    "Expected for some work": {
+      "yes": 871,
+      "n": 1416,
+      "pct": 61.5,
+      "margin": 2.5
+    },
+    "Optional": {
+      "yes": 1984,
+      "n": 3284,
+      "pct": 60.4,
+      "margin": 1.7
+    },
+    "Measured or evaluated": {
+      "yes": 757,
+      "n": 1264,
+      "pct": 59.9,
+      "margin": 2.7
+    }
+  },
+  "daily_use": {
+    "Approved tools + guidance": {
+      "yes": 1914,
+      "n": 3144,
+      "pct": 60.9,
+      "margin": 1.7
+    },
+    "Varies by team": {
+      "yes": 1159,
+      "n": 2088,
+      "pct": 55.5,
+      "margin": 2.1
+    },
+    "Expected for some work": {
+      "yes": 1003,
+      "n": 1495,
+      "pct": 67.1,
+      "margin": 2.4
+    },
+    "Optional": {
+      "yes": 1591,
+      "n": 3887,
+      "pct": 40.9,
+      "margin": 1.5
+    },
+    "Measured or evaluated": {
+      "yes": 997,
+      "n": 1335,
+      "pct": 74.7,
+      "margin": 2.3
+    }
+  },
+  "favorable_among_daily": {
+    "Approved tools + guidance": {
+      "yes": 1523,
+      "n": 1913,
+      "pct": 79.6,
+      "margin": 1.8
+    },
+    "Varies by team": {
+      "yes": 881,
+      "n": 1158,
+      "pct": 76.1,
+      "margin": 2.5
+    },
+    "Expected for some work": {
+      "yes": 706,
+      "n": 1002,
+      "pct": 70.5,
+      "margin": 2.8
+    },
+    "Optional": {
+      "yes": 1207,
+      "n": 1587,
+      "pct": 76.1,
+      "margin": 2.1
+    },
+    "Measured or evaluated": {
+      "yes": 665,
+      "n": 996,
+      "pct": 66.8,
+      "margin": 2.9
+    }
+  },
+  "favorable_among_non_daily": {
+    "Approved tools + guidance": {
+      "yes": 476,
+      "n": 981,
+      "pct": 48.5,
+      "margin": 3.1
+    },
+    "Varies by team": {
+      "yes": 300,
+      "n": 695,
+      "pct": 43.2,
+      "margin": 3.7
+    },
+    "Expected for some work": {
+      "yes": 163,
+      "n": 409,
+      "pct": 39.9,
+      "margin": 4.7
+    },
+    "Optional": {
+      "yes": 774,
+      "n": 1693,
+      "pct": 45.7,
+      "margin": 2.4
+    },
+    "Measured or evaluated": {
+      "yes": 91,
+      "n": 266,
+      "pct": 34.2,
+      "margin": 5.7
+    }
+  },
+  "trusts_many_tasks": {
+    "Approved tools + guidance": {
+      "yes": 712,
+      "n": 2894,
+      "pct": 24.6,
+      "margin": 1.6
+    },
+    "Varies by team": {
+      "yes": 411,
+      "n": 1851,
+      "pct": 22.2,
+      "margin": 1.9
+    },
+    "Expected for some work": {
+      "yes": 378,
+      "n": 1414,
+      "pct": 26.7,
+      "margin": 2.3
+    },
+    "Optional": {
+      "yes": 586,
+      "n": 3286,
+      "pct": 17.8,
+      "margin": 1.3
+    },
+    "Measured or evaluated": {
+      "yes": 404,
+      "n": 1266,
+      "pct": 31.9,
+      "margin": 2.6
+    }
+  },
+  "favorable_within": {
+    "experience": {
+      "16+ years": {
+        "Approved tools + guidance": {
+          "yes": 914,
+          "n": 1217,
+          "pct": 75.1,
+          "margin": 2.4
+        },
+        "Varies by team": {
+          "yes": 558,
+          "n": 807,
+          "pct": 69.1,
+          "margin": 3.2
+        },
+        "Expected for some work": {
+          "yes": 391,
+          "n": 541,
+          "pct": 72.3,
+          "margin": 3.8
+        },
+        "Optional": {
+          "yes": 919,
+          "n": 1387,
+          "pct": 66.3,
+          "margin": 2.5
+        },
+        "Measured or evaluated": {
+          "yes": 334,
+          "n": 511,
+          "pct": 65.4,
+          "margin": 4.1
+        }
+      },
+      "6-15 years": {
+        "Approved tools + guidance": {
+          "yes": 782,
+          "n": 1156,
+          "pct": 67.6,
+          "margin": 2.7
+        },
+        "Varies by team": {
+          "yes": 438,
+          "n": 708,
+          "pct": 61.9,
+          "margin": 3.6
+        },
+        "Expected for some work": {
+          "yes": 333,
+          "n": 584,
+          "pct": 57.0,
+          "margin": 4.0
+        },
+        "Optional": {
+          "yes": 617,
+          "n": 1047,
+          "pct": 58.9,
+          "margin": 3.0
+        },
+        "Measured or evaluated": {
+          "yes": 330,
+          "n": 577,
+          "pct": 57.2,
+          "margin": 4.0
+        }
+      },
+      "0-5 years": {
+        "Approved tools + guidance": {
+          "yes": 296,
+          "n": 506,
+          "pct": 58.5,
+          "margin": 4.3
+        },
+        "Varies by team": {
+          "yes": 177,
+          "n": 325,
+          "pct": 54.5,
+          "margin": 5.4
+        },
+        "Expected for some work": {
+          "yes": 144,
+          "n": 281,
+          "pct": 51.2,
+          "margin": 5.8
+        },
+        "Optional": {
+          "yes": 428,
+          "n": 801,
+          "pct": 53.4,
+          "margin": 3.5
+        },
+        "Measured or evaluated": {
+          "yes": 89,
+          "n": 168,
+          "pct": 53.0,
+          "margin": 7.5
+        }
+      }
+    },
+    "company_size": {
+      "Under 100": {
+        "Approved tools + guidance": {
+          "yes": 578,
+          "n": 805,
+          "pct": 71.8,
+          "margin": 3.1
+        },
+        "Varies by team": {
+          "yes": 515,
+          "n": 767,
+          "pct": 67.1,
+          "margin": 3.3
+        },
+        "Expected for some work": {
+          "yes": 393,
+          "n": 585,
+          "pct": 67.2,
+          "margin": 3.8
+        },
+        "Optional": {
+          "yes": 1271,
+          "n": 2075,
+          "pct": 61.3,
+          "margin": 2.1
+        },
+        "Measured or evaluated": {
+          "yes": 165,
+          "n": 256,
+          "pct": 64.5,
+          "margin": 5.9
+        }
+      },
+      "1,000+": {
+        "Approved tools + guidance": {
+          "yes": 843,
+          "n": 1260,
+          "pct": 66.9,
+          "margin": 2.6
+        },
+        "Varies by team": {
+          "yes": 321,
+          "n": 537,
+          "pct": 59.8,
+          "margin": 4.1
+        },
+        "Expected for some work": {
+          "yes": 276,
+          "n": 462,
+          "pct": 59.7,
+          "margin": 4.5
+        },
+        "Optional": {
+          "yes": 333,
+          "n": 563,
+          "pct": 59.1,
+          "margin": 4.1
+        },
+        "Measured or evaluated": {
+          "yes": 389,
+          "n": 665,
+          "pct": 58.5,
+          "margin": 3.7
+        }
+      },
+      "100-999": {
+        "Approved tools + guidance": {
+          "yes": 549,
+          "n": 774,
+          "pct": 70.9,
+          "margin": 3.2
+        },
+        "Varies by team": {
+          "yes": 326,
+          "n": 513,
+          "pct": 63.5,
+          "margin": 4.2
+        },
+        "Expected for some work": {
+          "yes": 184,
+          "n": 337,
+          "pct": 54.6,
+          "margin": 5.3
+        },
+        "Optional": {
+          "yes": 326,
+          "n": 557,
+          "pct": 58.5,
+          "margin": 4.1
+        },
+        "Measured or evaluated": {
+          "yes": 194,
+          "n": 327,
+          "pct": 59.3,
+          "margin": 5.3
+        }
+      }
+    },
+    "Country": {
+      "United States of America": {
+        "Approved tools + guidance": {
+          "yes": 477,
+          "n": 698,
+          "pct": 68.3,
+          "margin": 3.5
+        },
+        "Varies by team": {
+          "yes": 250,
+          "n": 388,
+          "pct": 64.4,
+          "margin": 4.8
+        },
+        "Expected for some work": {
+          "yes": 232,
+          "n": 379,
+          "pct": 61.2,
+          "margin": 4.9
+        },
+        "Optional": {
+          "yes": 409,
+          "n": 661,
+          "pct": 61.9,
+          "margin": 3.7
+        },
+        "Measured or evaluated": {
+          "yes": 203,
+          "n": 356,
+          "pct": 57.0,
+          "margin": 5.1
+        }
+      },
+      "Germany": {
+        "Approved tools + guidance": {
+          "yes": 188,
+          "n": 293,
+          "pct": 64.2,
+          "margin": 5.5
+        },
+        "Varies by team": {
+          "yes": 115,
+          "n": 203,
+          "pct": 56.7,
+          "margin": 6.8
+        },
+        "Expected for some work": {
+          "yes": 86,
+          "n": 152,
+          "pct": 56.6,
+          "margin": 7.9
+        },
+        "Optional": {
+          "yes": 191,
+          "n": 362,
+          "pct": 52.8,
+          "margin": 5.1
+        },
+        "Measured or evaluated": {
+          "yes": 38,
+          "n": 71,
+          "pct": 53.5,
+          "margin": 11.6
+        }
+      },
+      "United Kingdom of Great Britain and Northern Ireland": {
+        "Approved tools + guidance": {
+          "yes": 135,
+          "n": 211,
+          "pct": 64.0,
+          "margin": 6.5
+        },
+        "Varies by team": {
+          "yes": 63,
+          "n": 112,
+          "pct": 56.2,
+          "margin": 9.2
+        },
+        "Expected for some work": {
+          "yes": 40,
+          "n": 88,
+          "pct": 45.5,
+          "margin": 10.4
+        },
+        "Optional": {
+          "yes": 114,
+          "n": 204,
+          "pct": 55.9,
+          "margin": 6.8
+        },
+        "Measured or evaluated": {
+          "yes": 32,
+          "n": 71,
+          "pct": 45.1,
+          "margin": 11.6
+        }
+      },
+      "India": {
+        "Approved tools + guidance": {
+          "yes": 97,
+          "n": 133,
+          "pct": 72.9,
+          "margin": 7.6
+        },
+        "Varies by team": {
+          "yes": 46,
+          "n": 71,
+          "pct": 64.8,
+          "margin": 11.1
+        },
+        "Expected for some work": {
+          "yes": 33,
+          "n": 52,
+          "pct": 63.5,
+          "margin": 13.1
+        },
+        "Optional": {
+          "yes": 81,
+          "n": 134,
+          "pct": 60.4,
+          "margin": 8.3
+        },
+        "Measured or evaluated": {
+          "yes": 66,
+          "n": 93,
+          "pct": 71.0,
+          "margin": 9.2
+        }
+      },
+      "Canada": {
+        "Approved tools + guidance": {
+          "yes": 82,
+          "n": 129,
+          "pct": 63.6,
+          "margin": 8.3
+        },
+        "Varies by team": {
+          "yes": 51,
+          "n": 85,
+          "pct": 60.0,
+          "margin": 10.4
+        },
+        "Expected for some work": {
+          "yes": 36,
+          "n": 62,
+          "pct": 58.1,
+          "margin": 12.3
+        },
+        "Optional": {
+          "yes": 68,
+          "n": 119,
+          "pct": 57.1,
+          "margin": 8.9
+        },
+        "Measured or evaluated": {
+          "yes": 33,
+          "n": 66,
+          "pct": 50.0,
+          "margin": 12.1
+        }
+      }
+    }
+  }
+}
